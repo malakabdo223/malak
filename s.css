@@ -1,0 +1,50 @@
+ul{
+    margin-left:90% ;
+
+  }
+  button{
+   
+    border-radius: 10px;
+   
+  }
+  img{
+    width: 70%;
+    height: 60%;
+    box-shadow: 10px 10px 10px rgb(27, 26, 26);
+  }
+  
+    
+    .cont{
+      background-color: rgb(2, 1, 2);
+    
+    }
+    .text1{
+      border-radius: 90%;
+      width: 50px;
+      background-color: blue;
+         color: aliceblue;
+         text-align: center;
+    }
+      .text2{
+      border-radius: 90%;
+        background-color: rgb(8, 79, 35);
+         width: 50px;
+          color: aliceblue;
+          text-align: center;
+    }
+      .text3{
+      border-radius: 90%;
+        background-color: rgb(133, 20, 69);
+         width: 50px;
+         text-align: center;
+            color: aliceblue;
+
+
+    }
+     .text4{
+      border-radius: 90%;
+        background-color: rgb(8, 75, 101);
+         width: 50px;
+         color: aliceblue;
+         text-align: center;
+    }

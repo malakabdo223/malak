@@ -7,11 +7,11 @@ ul{
     border-radius: 10px;
    
   }
-  img{
+  /* img{
     width: 70%;
     height: 60%;
     box-shadow: 10px 10px 10px rgb(27, 26, 26);
-  }
+  } */
   
     
     .cont{
@@ -48,3 +48,18 @@ ul{
          color: aliceblue;
          text-align: center;
     }
+    .card{
+      background-color: rgb(235, 242, 245);
+     text-align: left;
+     box-shadow: 10px 10px 10px rgb(21, 20, 20);
+     margin: 20PX;
+
+    }
+
+  
+    
+.form{
+  box-shadow:6px 6px 6px 6px  rgb(106, 106, 106) ;
+
+}
+  
